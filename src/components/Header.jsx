@@ -15,7 +15,7 @@ const Header = () => {
           </Link>
           <div>
             <a 
-              href="https://overbo.agenciamarka.com.br" 
+              href="https://overbo-app.vercel.app" 
               target="_blank" 
               rel="noreferrer" 
               className="btn btn-outline text-sm px-6 py-2"
