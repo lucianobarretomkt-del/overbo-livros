@@ -31,7 +31,7 @@ const Home = () => {
           </p>
           
           <div className="flex flex-col sm:flex-row justify-center gap-4">
-            <a href="https://overbo-app.vercel.app" className="btn btn-primary text-lg px-8 py-4">
+            <a href="https://app.overboevivo.com.br" className="btn btn-primary text-lg px-8 py-4">
               Comece Seu Devocional
               <ArrowRight size={20} />
             </a>
