@@ -13,7 +13,13 @@ const Header = () => {
             </div>
             <span className="font-bold text-2xl text-text-primary tracking-tight">O Verbo é Vivo</span>
           </Link>
-          <div>
+          <div className="flex items-center gap-2 sm:gap-4">
+            <Link to="/juizes" className="hidden sm:inline-block font-semibold text-text-secondary hover:text-primary transition-colors px-2">
+              Juízes
+            </Link>
+            <Link to="/salmos" className="hidden sm:inline-block font-semibold text-text-secondary hover:text-primary transition-colors px-2">
+              Salmos
+            </Link>
             <a 
               href="https://app.overboevivo.com.br" 
               target="_blank" 
