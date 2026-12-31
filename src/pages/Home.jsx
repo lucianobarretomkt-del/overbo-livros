@@ -38,6 +38,9 @@ const Home = () => {
             <Link to="/juizes" className="btn btn-outline text-lg px-8 py-4 bg-white">
               Estudar o Livro de Juízes
             </Link>
+            <Link to="/salmos" className="btn btn-outline text-lg px-8 py-4 bg-white">
+              Estudar o Livro de Salmos
+            </Link>
           </div>
         </div>
       </section>
